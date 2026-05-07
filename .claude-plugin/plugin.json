@@ -1,0 +1,20 @@
+{
+  "name": "opps",
+  "version": "1.0.0",
+  "description": "Chad Janis-style DTC consumer-product idea generation and evaluation. One agent (chad-janis-evaluator) that orchestrates eight MECE skills: tam-analyzer, ltv-cac-analyzer, format-wedge-analyzer, substantiation-analyzer, pubmed-research, fact-check, idea-screener, dtc-white-space-finder.",
+  "author": {
+    "name": "DQ"
+  },
+  "keywords": [
+    "dtc",
+    "consumer-products",
+    "supplements",
+    "idea-evaluation",
+    "tam",
+    "ltv-cac",
+    "format-wedge",
+    "substantiation",
+    "pubmed",
+    "fact-check"
+  ]
+}
